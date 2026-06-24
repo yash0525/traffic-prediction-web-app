@@ -1,0 +1,125 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [73.578, 15.885], [73.585, 15.900], [73.590, 15.920], [73.600, 15.935]
+        ]
+      },
+      "properties": {
+        "road": "NH66_Sawantwadi_Kudal_Malvan_Vengurla"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [73.590, 15.900], [73.600, 15.910], [73.610, 15.920]
+        ]
+      },
+      "properties": {
+        "road": "SH115_Kudal_Vengurla"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [73.620, 15.900], [73.630, 15.910], [73.640, 15.920]
+        ]
+      },
+      "properties": {
+        "road": "SH121_Kankavli_Banda_Malvan"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [73.650, 15.870], [73.660, 15.880], [73.670, 15.890]
+        ]
+      },
+      "properties": {
+        "road": "SH123_Vaibhavwadi_Dodamarg"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [73.620, 15.860], [73.630, 15.870], [73.640, 15.880]
+        ]
+      },
+      "properties": {
+        "road": "SH144_Kankavli_Deobag"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [73.610, 15.850], [73.620, 15.860], [73.630, 15.870]
+        ]
+      },
+      "properties": {
+        "road": "SH145_Banda_Vaibhavwadi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [73.590, 15.890], [73.600, 15.900]
+        ]
+      },
+      "properties": {
+        "road": "DR1_Kudal_Sawantwadi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [73.580, 15.870], [73.590, 15.880]
+        ]
+      },
+      "properties": {
+        "road": "DR2_Malvan_Tarkarli"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [73.620, 15.890], [73.630, 15.900]
+        ]
+      },
+      "properties": {
+        "road": "DR3_Vaibhavwadi_Banda"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [73.610, 15.880], [73.620, 15.890]
+        ]
+      },
+      "properties": {
+        "road": "DR4_Kankavli_Devgad"
+      }
+    }
+  ]
+}

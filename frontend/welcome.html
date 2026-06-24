@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Welcome - Sindhudurg Traffic Predictor</title>
+  <link rel="stylesheet" href="/static/style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;600&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <div class="welcome-container">
+    <div class="welcome-box">
+      <h1>Welcome to <span class="highlight">Sindhudurg Traffic Predictor</span></h1>
+      <p class="subtitle">Let's begin our journey</p>
+
+      <button id="startBtn" class="button">
+        <span class="car">🚗</span> Get Started
+      </button>
+    </div>
+  </div>
+
+  <script>
+    const button = document.getElementById('startBtn');
+    button.addEventListener('click', () => {
+      // Add loading animation class
+      button.classList.add('loading');
+      
+      // After animation, redirect
+      setTimeout(() => {
+        window.location.href = '/predict';
+      }, 1200); // time to match animation duration
+    });
+  </script>
+</body>
+</html>

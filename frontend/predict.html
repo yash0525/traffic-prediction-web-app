@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Sindhudurg Traffic Predictor</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/static/style.css" />
+</head>
+<body>
+
+  <div class="predict-container">
+    <h1>Sindhudurg Traffic Predictor</h1>
+    
+    <form id="predictForm" onsubmit="event.preventDefault(); getPrediction();">
+      <label for="road">Road:</label>
+      <select id="road" name="road" required>
+        <option value="SH115_Kudal_Vengurla">SH115 Kudal–Vengurla</option>
+        <option value="SH121_Kankavli_Banda_Malvan">SH121 Kankavli–Banda–Malvan</option>
+        <option value="SH123_Vaibhavwadi_Dodamarg">SH123 Vaibhavwadi–kankavli</option>
+        <option value="SH144_Kankavli_Deobag">SH144 Kankavli–Deobag</option>
+        <option value="SH145_Banda_Vaibhavwadi">SH145 Banda–Vaibhavwadi</option>
+        <option value="DR1_Kudal_Sawantwadi">DR1 Kudal–Sawantwadi</option>
+        <option value="DR2_Malvan_Tarkarli">DR2 Malvan–Tarkarli</option>
+        <option value="DR3_Vaibhavwadi_Banda">DR3 Vaibhavwadi–Banda</option>
+        <option value="DR4_Kankavli_Devgad">DR4 Kankavli–Devgad</option>
+      </select>
+
+      <label for="datetime">Datetime:</label>
+      <input type="datetime-local" id="datetime" name="datetime" required />
+
+      <label for="rainfall">Rainfall (mm):</label>
+      <input type="number" id="rainfall" name="rainfall" value="0" min="0" required />
+
+      <button id="predictBtn" type="submit">Predict</button>
+    </form>
+    
+    <button id="openChatBtn" type="button" style="margin-top: 20px; padding: 10px 20px; font-size: 1rem;">
+    Open Traffic Chatbot
+  </button>
+
+  <script>
+    document.getElementById('openChatBtn').addEventListener('click', () => {
+      window.location.href = '/chat';
+    });
+  </script>
+
+    <h2>Prediction:</h2>
+    <div id="result">No prediction yet.</div>
+    <div id="loading" style="display:none;">Loading prediction...</div>
+
+  </div>
+
+  <script src="/static/script.js"></script>
+</body>
+</html>
